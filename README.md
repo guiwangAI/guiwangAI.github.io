@@ -7,7 +7,11 @@ A responsive static academic website presenting research interests, publications
 ## Maintenance
 
 - `index.html`: website content, styling, and interaction logic.
-- `assets/portrait.jpg`: portrait image (upload if not present).
+- `portrait.jpg`: profile portrait.
+- `hlcu.jpg`: HLCU qualitative comparison.
+- `zaugs.jpg`: ZAUGS framework figure.
+
+Upload the three JPG files to the repository root. The page gracefully hides missing figures and uses initials when the portrait is missing.
 
 ## Deployment
 
